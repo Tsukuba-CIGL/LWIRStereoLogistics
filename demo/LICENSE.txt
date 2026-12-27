@@ -1,0 +1,124 @@
+LWIRStereoLogistics Dataset License
+
+Copyright (c) 2026 University of Tsukuba and Toyota Industries Corporation.
+All rights reserved.
+
+This license ("License") governs the use of the LWIRStereoLogistics dataset. By using,
+copying, modifying or sharing the Dataset, You agree to the terms of this License. If You do
+not agree, do not use the Dataset.
+
+
+1. Definitions
+
+"Licensors" means the University of Tsukuba and Toyota Industries Corporation.
+
+"You" means the individual or legal entity exercising rights under this License.
+
+"Dataset" means the LWIRStereoLogistics dataset distributed by the Licensors, including its
+images, depth data, ground truth, masks, calibration data, metadata, evaluation results and
+documentation.
+
+"Adapted Dataset" means any material in which the Dataset, in whole or in part, is
+translated, altered, arranged, transformed or otherwise modified, such as cropped, resampled
+or converted data, new ground truth or masks, and added annotations.
+
+"Non-Commercial" means not primarily intended for or directed towards commercial advantage
+or monetary compensation.
+
+"Share" means to provide material to the public or to any third party by any means, such as
+reproduction, public display, distribution, uploading or making available online.
+
+
+2. License Grant
+
+Subject to the terms of this License, the Licensors grant You a worldwide, royalty-free,
+non-exclusive and non-sublicensable license to:
+  (a) reproduce and Share the Dataset, in whole or in part, for Non-Commercial purposes only;
+      and
+  (b) produce, reproduce and Share Adapted Dataset for Non-Commercial purposes only.
+
+
+3. Non-Commercial Use Only
+
+You may not use or Share the Dataset or any Adapted Dataset for any purpose that is not
+Non-Commercial. For use that is not Non-Commercial, please contact:
+Shiori Kuno, Toyota Industries Corporation (shiori.kuno@mail.toyota-shokki.co.jp)
+
+
+4. Conditions for Sharing
+
+If You Share the Dataset or any Adapted Dataset, in whole or in part, You must:
+  (a) keep the copyright notice above and include a copy of, or a link to, this License;
+  (b) give attribution by citing the paper listed in Section 5;
+  (c) indicate whether You modified the Dataset, and keep any indication of earlier
+      modifications;
+  (d) Share any Adapted Dataset under this License only; and
+  (e) not offer or impose any additional or different terms or conditions, or apply any
+      technical measures, that restrict the recipients' exercise of the rights granted by this
+      License.
+
+
+5. Attribution
+
+If You publish results obtained with the Dataset or any Adapted Dataset, You must cite the
+following paper:
+
+  K. Ishikawa, S. Kuno, K. Kitazawa, A. Hanyu, H. Soda and T. Takatani,
+  "LWIR Stereo in Logistics: Measuring the Goods That Visible Stereo Sees Through,"
+  in Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision
+  (WACV), 2027.
+
+
+6. No Patent or Trademark License
+
+No license is granted under any patent, utility model, design or trademark rights of the
+Licensors or of any third party, whether expressly, by implication, by estoppel or otherwise.
+The terms and conditions for using this dataset are separate from those governing the
+practice of any patented or patent-pending inventions depicted in the dataset. The scenes with
+emissivity markers (floor_mark/ and container_mark/) depict a method that is the subject of a
+pending patent application by the Licensors. Product packaging visible in the images may
+contain trademarks of their respective owners. This License does not grant permission to use
+the names, logos or trademarks of the Licensors, except as required to comply with
+Sections 4 and 5.
+
+
+7. Disclaimer of Warranty
+
+THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, ACCURACY, COMPLETENESS, ABSENCE OF ERRORS, AND NON-INFRINGEMENT OF ANY PATENT,
+COPYRIGHT, TRADEMARK OR OTHER INTELLECTUAL PROPERTY RIGHTS OF THIRD PARTIES. THE LICENSORS
+HAVE NO OBLIGATION TO PROVIDE SUPPORT, MAINTENANCE, UPDATES OR CORRECTIONS.
+
+
+8. Limitation of Liability
+
+IN NO EVENT SHALL THE LICENSORS OR THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR OTHERWISE,
+INCLUDING CLAIMS OF INFRINGEMENT OF THIRD-PARTY RIGHTS, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE DATASET, ANY ADAPTED
+DATASET OR THE USE OF OR OTHER DEALINGS IN THEM, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES.
+
+
+9. Termination and Discontinuation
+
+(a) This License terminates automatically if You breach any of its terms.
+
+(b) If this License terminates under Section 9(a), it is reinstated automatically as of the
+    date the breach is cured, provided it is cured within 30 days of Your discovery of the
+    breach. The Licensors may also reinstate it by express notice.
+
+(c) The Licensors may discontinue the distribution of the Dataset at any time without notice.
+    Discontinuation does not terminate this License for copies of the Dataset obtained before
+    it.
+
+(d) Sections 6, 7, 8, 9 and 10 survive termination.
+
+
+10. Governing Law and Arbitration
+
+This License will be governed by and construed in accordance with the laws of Japan, without
+regard to conflict of law principles. All disputes, controversies or differences arising out of
+this License shall be finally and bindingly settled by arbitration in Tokyo, Japan in accordance
+with the rules of the Japan Commercial Arbitration Association using the Japanese language.

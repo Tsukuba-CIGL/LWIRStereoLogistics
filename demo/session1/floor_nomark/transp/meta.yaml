@@ -1,0 +1,18 @@
+session: 1
+placement: floor_nomark
+item: transp
+thermal:
+  frames_left: 100
+  frames_right: 100
+  synchronized_pairs: 96
+  no_mean_frame: 20260616_164948_796.tiff
+  no_mean_frame_paper:
+    left: 20260616_164949_788.tiff
+    right: 20260616_164949_788.tiff
+zivid_capture: '20260616_165928_103'
+mask:
+  margin_mm: 5.0
+  margin_eff_mm: 5.0
+  height_p95_mm: 110.6
+demo_sample: Two frames per side (no_mean_frame and no_mean_frame_paper) and the float64
+  temporal mean of all 100 frames in thermal_mean/. LWIR ground truth and masks only.

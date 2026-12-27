@@ -1,0 +1,7 @@
+# The minimal configuration of Tab. 3 ("LWIR + basic tone map + frozen model"):
+# one frame per view, no denoising, no upsampling, rectified, linear min-max tone map.
+denoise: no_denoise
+tonemap: linear_minmax
+mean: false
+rectify: true
+scale: 1.0

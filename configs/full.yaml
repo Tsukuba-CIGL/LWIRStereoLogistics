@@ -1,0 +1,9 @@
+# "full" configuration: the fixed front end the paper proposes, used for its main results
+# (Tab. 1, 2, 4, 5): temporal mean over all frames, stripe denoising, 2x cubic upsampling,
+# rectification, linear min-max tone map. Values use the names of results/evaluation_*.csv.
+denoise: denoise_stripe_thresh   # denoise_stripe_thresh | no_denoise
+tonemap: linear_minmax           # linear_minmax | linear_1-99 | gamma20 | sigmoid | equalize |
+                                 # equalize_gamma05 | fieldscale_orig | fieldscale_clahe
+mean: true                       # average all frames of each view; false = one frame per view
+rectify: true
+scale: 2.0                       # 1.0 = no upsampling

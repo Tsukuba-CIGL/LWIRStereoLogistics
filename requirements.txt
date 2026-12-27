@@ -1,0 +1,27 @@
+# Python 3.11. Install into a fresh environment:
+#     pip install -r requirements.txt
+# The versions are the ones that reproduce the paper's depth maps bit for bit
+# (NVIDIA RTX PRO 4000 Blackwell, CUDA 12.8). Blackwell GPUs need torch >= 2.7;
+# on older GPUs other CUDA builds of torch work, with possibly tiny numerical differences.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+
+# this repository
+numpy==2.4.2
+opencv-python==4.13.0.92
+pyyaml==6.0.3
+pillow==12.1.1
+
+# imported by FoundationStereo for inference
+omegaconf==2.3.0
+timm==1.0.24
+einops==0.8.2
+scipy==1.17.0
+huggingface-hub==1.4.1
+imageio==2.37.2
+open3d==0.19.0
+trimesh==4.11.2
+pandas==3.0.0
+joblib==1.5.3
+transformations==2026.1.18
